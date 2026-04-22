@@ -1,0 +1,13 @@
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\bin\Debug\Hospital_Management_System.exe.config
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\bin\Debug\Hospital_Management_System.exe
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\bin\Debug\Hospital_Management_System.pdb
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.csproj.AssemblyReference.cache
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.BillingForm.resources
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.DoctorForm.resources
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.HospitalDashboard.resources
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.PatientForm.resources
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.Properties.Resources.resources
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.csproj.GenerateResource.cache
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.csproj.CoreCompileInputs.cache
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.exe
+C:\Users\aaron\source\repos\Hospital_Management_System\Hospital_Management_System\obj\Debug\Hospital_Management_System.pdb
